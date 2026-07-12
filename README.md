@@ -221,3 +221,8 @@ Key AI-assisted decisions included:
 
 *Built for InsideIIM × Altuni AI Labs Take-Home Assignment*  
 *Tech: Next.js · LangGraph.js · LangChain.js · Google Gemini · TwelveData API*
+
+
+
+GitHub Repository: https://github.com/prathik3124/InsideIIM_Project
+Vercel Live URL: https://inside-iim-project-nine.vercel.app/
